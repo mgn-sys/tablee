@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tablée — Accueil</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #1A1612;
+    color: #F7F3EC;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    padding: 40px 24px;
+  }
+  .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: #F7F3EC;
+  }
+  .logo em { color: #C4653A; font-style: italic; }
+  .tagline { font-size: 14px; color: rgba(247,243,236,0.5); text-align: center; }
+  .cards { display: flex; flex-direction: column; gap: 16px; width: 100%; max-width: 360px; }
+  a.card {
+    display: flex; align-items: center; gap: 18px;
+    padding: 24px 28px;
+    border-radius: 18px;
+    text-decoration: none;
+    transition: transform .2s;
+  }
+  a.card:hover { transform: translateY(-2px); }
+  .card-pro { background: #C4653A; color: white; }
+  .card-client { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); color: #F7F3EC; }
+  .card-icon { font-size: 28px; }
+  .card-title { font-size: 17px; font-weight: 500; }
+  .card-sub { font-size: 12px; opacity: .65; margin-top: 2px; }
+  .version { font-size: 11px; color: rgba(247,243,236,0.25); margin-top: 16px; }
+</style>
+</head>
+<body>
+  <div>
+    <div class="logo"><em>Tablée</em></div>
+    <div class="tagline" style="margin-top:8px;">L'addition en groupe, sans friction</div>
+  </div>
+  <div class="cards">
+    <a class="card card-pro" href="dashboard.html">
+      <span class="card-icon">🍽️</span>
+      <div>
+        <div class="card-title">Espace restaurateur</div>
+        <div class="card-sub">Gérer les tables & commandes</div>
+      </div>
+    </a>
+    <a class="card card-client" href="table.html">
+      <span class="card-icon">📱</span>
+      <div>
+        <div class="card-title">Vue client (démo)</div>
+        <div class="card-sub">Simuler un scan de QR code</div>
+      </div>
+    </a>
+  </div>
+  <div class="version">Version démo · Données locales · Paiement simulé</div>
+</body>
+</html>
